@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psycopg
+sqlalchemy
+pandas
+scikit-learn
+lightgbm
+annoy
+python-dotenv
