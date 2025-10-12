@@ -88,10 +88,10 @@ npm run dev
   npx drizzle-kit generate --name=db_init
   npx drizzle-kit migrate
 
-- Seed dummy data
+- Seed dummy data using cron files
   - create some dummy users
-  - import movies data from `https://www.themoviedb.org/` using node cron/populateMoviesTable.js
-  - create some dummy ratings using node cron/populateRatingsTable.js
+  - import movies data from `https://www.themoviedb.org/`
+  - create some dummy ratings
 
 7️⃣ Run the FastAPI server
 --------------------------
