@@ -1,5 +1,6 @@
 cron/.env
 backend/.env
 recommendor/.env
+
 backend/node_modules/
 cron/node_modules/

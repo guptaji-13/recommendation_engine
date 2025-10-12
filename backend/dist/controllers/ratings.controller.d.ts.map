@@ -1,1 +1,0 @@
-{"version":3,"file":"ratings.controller.d.ts","sourceRoot":"","sources":["../../src/controllers/ratings.controller.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAGjD,qBAAa,gBAAgB;WACf,YAAY,CAAC,GAAG,EAAE,OAAO,EAAE,GAAG,EAAE,QAAQ;CAarD"}
