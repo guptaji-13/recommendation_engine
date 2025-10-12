@@ -4,3 +4,5 @@ recommendor/.env
 
 backend/node_modules/
 cron/node_modules/
+
+backend/dist
