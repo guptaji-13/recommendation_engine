@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1760072137499,
+      "tag": "0000_init",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1760091409123,
+      "tag": "0001_updated_movies_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1760093192883,
+      "tag": "0002_dropped_column_from_movies",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1760095204400,
+      "tag": "0003_renamed_column_movies_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1760177459199,
+      "tag": "0004_created_ratings_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1760180196913,
+      "tag": "0005_updated_rating_table_column_names",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1760180263465,
+      "tag": "0006_updated_rating_table_column_names",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1760264721356,
+      "tag": "0007_removed_event_value_column_from_events",
+      "breakpoints": true
+    }
+  ]
+}
