@@ -176,22 +176,19 @@ const fetchMovies = async (page) => {
 };
 
 const init = async () => {
-	const movies = await pool.query("SELECT id FROM movies");
-	const movieIds = movies.rows.map((m) => m.id);
-	console.log(movieIds.toString());
-	// await fetchLanguages();
-	// await fetchGenres();
-	// await fetchKeywords();
-	// await fetchActors();
-	// for (let page = 11; page <= 10; page++) {
-	// 	console.log(`Fetching movies from page ${page}`);
-	// 	await fetchMovies(page);
-	// 	console.log(
-	// 		`Fetched ${fetchCount} movies so far. Successfully inserted: ${successCount}, Errors: ${errorCount}`
-	// 	);
-	// }
-	// pool.end();
-	// console.log("Finished populating movies table.");
+	await fetchLanguages();
+	await fetchGenres();
+	await fetchKeywords();
+	await fetchActors();
+	for (let page = 1; page <= 100; page++) {
+		console.log(`Fetching movies from page ${page}`);
+		await fetchMovies(page);
+		console.log(
+			`Fetched ${fetchCount} movies so far. Successfully inserted: ${successCount}, Errors: ${errorCount}`
+		);
+	}
+	pool.end();
+	console.log("Finished populating movies table.");
 };
 
 init();
