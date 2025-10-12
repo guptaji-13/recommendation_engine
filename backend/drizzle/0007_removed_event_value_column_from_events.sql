@@ -1,1 +1,0 @@
-ALTER TABLE "user_events" DROP COLUMN "event_value";
