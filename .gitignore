@@ -7,3 +7,10 @@ cron/node_modules/
 
 backend/dist
 backend/drizzle
+
+**/__pycache__/
+**/*.pyc
+
+recommendor/annoy_metadata.ann
+recommendor/lgb_model_metadata.pkl
+recommendor/movie_index_map.pkl

@@ -9,7 +9,7 @@ const pool = new Pool({
 	max: 10,
 });
 
-export const db = drizzle(pool);
+export const db = drizzle(pool, { logger: true });
 
 // Optional: export pool for raw SQL usage (hybrid)
 export { pool };
